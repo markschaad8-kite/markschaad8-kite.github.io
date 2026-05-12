@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mark Schaad — Personal Finance Dashboard</title>
+  <meta name="description" content="A self-hosted household finance dashboard: net worth, cash flow, budgeting, and investment tracking for personal use." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Mark Schaad</h1>
+      <p class="tagline">Self-hosted household finance dashboard</p>
+    </header>
+
+    <section>
+      <h2>About this project</h2>
+      <p>
+        This site documents a personal software project: a self-hosted
+        financial dashboard that aggregates household accounts into a single
+        net-worth and cash-flow view. It is built and maintained by a single
+        developer (me) for use by my immediate family. It is not a commercial
+        product and is not offered to outside users.
+      </p>
+    </section>
+
+    <section>
+      <h2>What it does</h2>
+      <ul>
+        <li>Aggregates checking, savings, credit card, and brokerage balances into one view</li>
+        <li>Tracks net worth over time with daily snapshots</li>
+        <li>Categorizes transactions and surfaces monthly cash flow vs. a household budget</li>
+        <li>Tracks investment holdings and cost basis</li>
+        <li>Imports brokerage and bank statements (PDF) for historical backfill</li>
+        <li>Runs on a Raspberry Pi on my home network</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Stack</h2>
+      <ul>
+        <li>Python (Flask) backend</li>
+        <li>SQLite, per-user tables</li>
+        <li>Jinja templates, vanilla JS frontend</li>
+        <li>OAuth + read-only API integrations with the financial institutions used by my household</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Privacy &amp; scope</h2>
+      <p>
+        All data is stored locally on hardware I own. The application is not
+        public; it is reachable only to my household over a private network
+        tunnel. No data is sold, shared, or used for anything outside the
+        household&rsquo;s own financial planning.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>
+        GitHub: <a href="https://github.com/markschaad8-kite">@markschaad8-kite</a><br />
+        Email: <a href="mailto:mark.schaad8@gmail.com">mark.schaad8@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      <p>&copy; Mark Schaad. Personal project &mdash; not a commercial service.</p>
+    </footer>
+  </main>
+</body>
+</html>
